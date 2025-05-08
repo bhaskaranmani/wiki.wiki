@@ -1,1 +1,9 @@
-Sidebar
+* [Home](https://github.com/bhaskaranmani/wiki/wiki)
+  * [Project 1](https://github.com/bhaskaranmani/wiki/wiki/Project-1)
+    * [Section 1](https://github.com/bhaskaranmani/wiki/wiki/Project-1-Section-1)
+    * [Section 2](https://github.com/bhaskaranmani/wiki/wiki/Project-1-Section-2)
+  * [Project 2](https://github.com/bhaskaranmani/wiki/wiki/Project-2)
+    * [Section 1](https://github.com/bhaskaranmani/wiki/wiki/Project-2-Section-1)
+    * [Section 2](https://github.com/bhaskaranmani/wiki/wiki/Project-2-Section-2)
+    * [Section 3](https://github.com/bhaskaranmani/wiki/wiki/Project-2-Section-3)
+  * [Project 3](https://github.com/bhaskaranmani/wiki/wiki/Project-3)
